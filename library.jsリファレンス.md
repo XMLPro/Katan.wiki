@@ -19,3 +19,6 @@ foobar
 
 # GenerateTiles関数
 Tileクラスを必要数生成して返します。
+
+## メソッドの説明
+piyopiyo
