@@ -5,7 +5,7 @@
 
 # PaintMapクラス
 マップの描画をします。  
-操作したいcanvas要素に対して```getContext("2d")```してインスタンスを作成する際に渡すことでそのcanvasに対して描画を行います。
+操作したいcanvas要素に対して```getContext("2d")```し、PaintMapクラスのインスタンスを作成する際に渡すことで、PaintMapはそのcanvasに対して描画を行います。
 
 ## メソッドの説明
 hogehoge
