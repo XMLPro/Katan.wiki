@@ -24,5 +24,5 @@ foobar
 # GenerateTiles関数
 Tileクラスを必要数生成して返します。
 
-## メソッドの説明
-piyopiyo
+## 引数
+tileNum : タイルの数を取ります。引数を指定しないと19枚作って返します。
